@@ -62,3 +62,4 @@ Set the host tempo before loading a single phrase bank, and save a preset with y
 Heavyocity and Master Sessions are trademarks of Heavyocity Media. Windows is a trademark of Microsoft. Product behavior and available content depend on the installed version and your host DAW.
 
 <!-- m:55c6531d7f -->
+
